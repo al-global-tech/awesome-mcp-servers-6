@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="mcpservers.sh" width="154" height="38"></a>
+  <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="MCPServers" width="154" height="38"></a>
 </p>
 
 <h1 align="center">Awesome MCP Servers</h1>
@@ -116,9 +116,9 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 The **Listed on mcpservers.sh** badge is optional. Adding it to your README, docs, or website lets us confirm you maintain the server, and listings with the badge are prioritised for **Verified status** and **fast-track review**.
 
 <p align="center">
-  <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="Listed on mcpservers.sh" width="154" height="38"></a>
+  <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="MCPServers" width="154" height="38"></a>
   &nbsp;&nbsp;
-  <a href="https://mcpservers.sh"><img src="badges/listed-dark.svg" alt="Listed on mcpservers.sh (dark)" width="154" height="38"></a>
+  <a href="https://mcpservers.sh"><img src="badges/listed-dark.svg" alt="MCPServers" width="154" height="38"></a>
 </p>
 
 **Markdown** (use the dark variant automatically on GitHub's dark theme):
@@ -127,7 +127,7 @@ The **Listed on mcpservers.sh** badge is optional. Adding it to your README, doc
 <a href="https://mcpservers.sh">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-dark.svg">
-    <img alt="Listed on mcpservers.sh" src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" width="154" height="38">
+    <img alt="MCPServers" src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" width="154" height="38">
   </picture>
 </a>
 ```
@@ -136,7 +136,7 @@ The **Listed on mcpservers.sh** badge is optional. Adding it to your README, doc
 
 ```html
 <a href="https://mcpservers.sh">
-  <img src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" alt="Listed on mcpservers.sh" width="154" height="38">
+  <img src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" alt="MCPServers" width="154" height="38">
 </a>
 ```
 

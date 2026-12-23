@@ -31,16 +31,16 @@ Prefer not to open a PR? Use the [submission form](https://github.com/mcpservers
 The **Listed on mcpservers.sh** badge is optional. If you maintain a listed server and add the badge to your README, docs, or website, we can confirm ownership, and your listing is prioritised for **Verified status** and **fast-track review**.
 
 <p>
-  <img src="badges/listed-light.svg" alt="Listed on mcpservers.sh" width="154" height="38">
+  <img src="badges/listed-light.svg" alt="MCPServers" width="154" height="38">
   &nbsp;&nbsp;
-  <img src="badges/listed-dark.svg" alt="Listed on mcpservers.sh (dark)" width="154" height="38">
+  <img src="badges/listed-dark.svg" alt="MCPServers" width="154" height="38">
 </p>
 
 ```md
 <a href="https://mcpservers.sh">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-dark.svg">
-    <img alt="Listed on mcpservers.sh" src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" width="154" height="38">
+    <img alt="MCPServers" src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" width="154" height="38">
   </picture>
 </a>
 ```
