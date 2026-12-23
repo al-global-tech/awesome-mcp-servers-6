@@ -1,0 +1,66 @@
+name: Submit an MCP server
+description: Suggest an MCP server to add to the mcpservers.sh awesome list.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to the **mcpservers.sh** awesome list. Please fill in every required field. See CONTRIBUTING.md for the quality bar.
+  - type: input
+    id: name
+    attributes:
+      label: Server name
+      placeholder: "e.g. the official MCP server name"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Repository or website URL
+      description: Link to the server's public repository, package page, or official documentation.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Developer Tools
+        - Databases
+        - Browser & Scraping
+        - Cloud & DevOps
+        - Productivity & Docs
+        - Search & Web
+        - AI & Memory
+        - Payments & Commerce
+        - Other (suggest a new category)
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: One factual sentence describing what it does. No marketing superlatives.
+    validations:
+      required: true
+  - type: input
+    id: badge_url
+    attributes:
+      label: Badge URL (optional)
+      description: If you added the optional "Listed on mcpservers.sh" badge, link the page where it appears so we can prioritise Verified status and fast-track review.
+      placeholder: https://github.com/your-org/your-repo#readme
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The URL is live and publicly accessible.
+          required: true
+        - label: I am the maintainer, or I am suggesting this MCP server as a community member.
+          required: true
+        - label: This MCP server is not already on the list.
+          required: true

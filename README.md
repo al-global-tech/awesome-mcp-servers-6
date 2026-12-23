@@ -1,0 +1,151 @@
+<p align="center">
+  <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="mcpservers.sh" width="232" height="44"></a>
+</p>
+
+<h1 align="center">Awesome MCP Servers</h1>
+
+<p align="center">
+  A curated list of Model Context Protocol (MCP) servers, maintained alongside <a href="https://mcpservers.sh"><strong>mcpservers.sh</strong></a>.<br>
+  Browse and compare servers by category, runtime, and supported clients like Claude, Cursor, and VS Code on <a href="https://mcpservers.sh">mcpservers.sh</a>.
+</p>
+
+<p align="center">
+  <a href="https://mcpservers.sh">Website</a> ·
+  <a href="https://mcpservers.sh/categories">Categories</a> ·
+  <a href="https://mcpservers.sh/guides">Guides</a> ·
+  <a href="https://mcpservers.sh/submit">Submit a Server</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
+
+## Contents
+
+- [Developer Tools](#developer-tools) (6)
+- [Databases](#databases) (5)
+- [Browser & Scraping](#browser--scraping) (4)
+- [Cloud & DevOps](#cloud--devops) (3)
+- [Productivity & Docs](#productivity--docs) (4)
+- [Search & Web](#search--web) (4)
+- [AI & Memory](#ai--memory) (2)
+- [Payments & Commerce](#payments--commerce) (2)
+- [Guides](#guides)
+- [Get Listed & Get the Verified Badge](#get-listed--get-the-verified-badge)
+- [Contributing](#contributing)
+
+This list currently includes **30 MCP servers** across **8 categories**, mirroring the directory on [mcpservers.sh](https://mcpservers.sh). Each entry links to the server's source or official documentation, with a link to its full listing on mcpservers.sh.
+
+## Developer Tools
+
+[Developer Tools on mcpservers.sh](https://mcpservers.sh/categories/developer-tools)
+
+- [Context7 MCP Server](https://github.com/upstash/context7) - Fetch up-to-date, version-specific library documentation and code examples. *(Upstash; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/context7)
+- [Figma MCP Server](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Dev-Mode-MCP-Server) - Extract design tokens, layout trees, variables, and component specs from Figma. *(Figma; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/figma)
+- [Filesystem MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Sandboxed local file read, write, search, and directory tree access. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/filesystem)
+- [GitHub MCP Server](https://github.com/github/github-mcp-server) - Manage repositories, pull requests, issues, code search, and Actions workflows. *(GitHub; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/github)
+- [Linear MCP Server](https://linear.app/docs/mcp) - Create, update, search, and triage Linear issues, cycles, and projects. *(Linear; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/linear)
+- [Sentry MCP Server](https://github.com/getsentry/sentry-mcp) - Inspect production stack traces, recent releases, and error root causes. *(Sentry; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/sentry)
+
+## Databases
+
+[Databases on mcpservers.sh](https://mcpservers.sh/categories/databases)
+
+- [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) - Create Serverless Postgres branches, run SQL, and test schema migrations safely. *(Neon; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/neon)
+- [PostgreSQL MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/postgres) - Inspect PostgreSQL schemas and run read-only SQL queries from your agent. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/postgres)
+- [Prisma MCP Server](https://github.com/prisma/prisma) - Run Prisma migrations, inspect schema status, and provision Prisma Postgres. *(Prisma; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/prisma)
+- [SQLite MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/sqlite) - Query, inspect, and analyze local SQLite databases with zero setup. *(MCP Community; Local (Python))* [mcpservers.sh listing](https://mcpservers.sh/servers/sqlite)
+- [Supabase MCP Server](https://github.com/supabase-community/supabase-mcp) - Manage Supabase projects, Postgres tables, migrations, Edge Functions, and logs. *(Supabase; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/supabase)
+
+## Browser & Scraping
+
+[Browser & Scraping on mcpservers.sh](https://mcpservers.sh/categories/browser-scraping)
+
+- [Browserbase MCP Server](https://github.com/browserbase/mcp-server-browserbase) - Run cloud-hosted headless browser sessions with Stagehand automation. *(Browserbase; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/browserbase)
+- [Firecrawl MCP Server](https://github.com/mendableai/firecrawl-mcp-server) - Scrape JS-rendered pages, crawl sitemaps, and extract structured JSON. *(Firecrawl; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/firecrawl)
+- [Playwright MCP Server](https://github.com/microsoft/playwright-mcp) - Drive real Chromium, Firefox, or WebKit browsers via accessibility snapshots. *(Microsoft; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/playwright)
+- [Puppeteer MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer) - Automate headless Chrome, capture screenshots, and run page JavaScript. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/puppeteer)
+
+## Cloud & DevOps
+
+[Cloud & DevOps on mcpservers.sh](https://mcpservers.sh/categories/cloud-devops)
+
+- [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) - Inspect Workers, KV, D1, R2, DNS zones, and observability logs. *(Cloudflare; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/cloudflare)
+- [Docker MCP Toolkit](https://github.com/docker/mcp-gateway) - Manage local containers, images, compose stacks, and MCP server catalogs. *(Docker; Local (Docker))* [mcpservers.sh listing](https://mcpservers.sh/servers/docker)
+- [Vercel MCP Server](https://vercel.com/docs/mcp/vercel-mcp) - Inspect Vercel deployments, build logs, projects, and domains via OAuth. *(Vercel; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/vercel)
+
+## Productivity & Docs
+
+[Productivity & Docs on mcpservers.sh](https://mcpservers.sh/categories/productivity-docs)
+
+- [Google Drive MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) - Search Google Drive files and read Docs, Sheets, and Slides as text. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/google-drive)
+- [HubSpot MCP Server](https://github.com/HubSpot/mcp-server) - Query CRM contacts, companies, deals, and engagement notes from your agent. *(HubSpot; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/hubspot)
+- [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) - Search Notion workspaces, read pages, and update structured databases. *(Notion; Remote (hosted))* [mcpservers.sh listing](https://mcpservers.sh/servers/notion)
+- [Slack MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/slack) - Read Slack channels, inspect threads, search workspace history, and post updates. *(MCP / Slack; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/slack)
+
+## Search & Web
+
+[Search & Web on mcpservers.sh](https://mcpservers.sh/categories/search-web)
+
+- [Brave Search MCP Server](https://github.com/brave/brave-search-mcp-server) - Fast, independent web, news, and local business search via the Brave Search API. *(Brave; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/brave-search)
+- [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server) - Neural web search, code context search, and company research for AI agents. *(Exa; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/exa)
+- [Fetch MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) - Fetch any public web page and convert HTML into clean, chunkable Markdown. *(Anthropic / MCP; Local (Python))* [mcpservers.sh listing](https://mcpservers.sh/servers/fetch)
+- [Tavily MCP Server](https://github.com/tavily-ai/tavily-mcp) - Real-time AI web search, multi-URL extraction, and site mapping. *(Tavily; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/tavily)
+
+## AI & Memory
+
+[AI & Memory on mcpservers.sh](https://mcpservers.sh/categories/ai-memory)
+
+- [Memory MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) - Persistent local knowledge-graph memory across AI chat and coding sessions. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/memory)
+- [Sequential Thinking MCP Server](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) - Structured, revisable step-by-step reasoning scratchpad for complex engineering tasks. *(Anthropic / MCP; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/sequential-thinking)
+
+## Payments & Commerce
+
+[Payments & Commerce on mcpservers.sh](https://mcpservers.sh/categories/payments-commerce)
+
+- [Shopify Dev MCP Server](https://shopify.dev/docs/apps/build/devmcp) - Search Shopify API docs and introspect Admin GraphQL schemas accurately. *(Shopify; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/shopify)
+- [Stripe MCP Server](https://github.com/stripe/agent-toolkit) - Search Stripe docs, inspect customers, subscriptions, and payment intents. *(Stripe; Local (Node))* [mcpservers.sh listing](https://mcpservers.sh/servers/stripe)
+
+## Guides
+
+- [Claude Code MCP setup](https://mcpservers.sh/guides/claude-code-mcp-setup)
+- [Cursor mcp.json guide](https://mcpservers.sh/guides/cursor-mcp-json-guide)
+- [Claude Desktop config](https://mcpservers.sh/guides/claude-desktop-config)
+- [npx vs uvx vs remote HTTP](https://mcpservers.sh/guides/npx-vs-uvx-vs-remote-http)
+- [MCP security and environment variables](https://mcpservers.sh/guides/mcp-security-env-vars)
+
+## Get Listed & Get the Verified Badge
+
+The **Listed on mcpservers.sh** badge is optional. Adding it to your README, docs, or website lets us confirm you maintain the server, and listings with the badge are prioritised for **Verified status** and **fast-track review**.
+
+<p align="center">
+  <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="Listed on mcpservers.sh" width="232" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="https://mcpservers.sh"><img src="badges/listed-dark.svg" alt="Listed on mcpservers.sh (dark)" width="232" height="44"></a>
+</p>
+
+**Markdown** (use the dark variant automatically on GitHub's dark theme):
+
+```md
+<a href="https://mcpservers.sh">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-dark.svg">
+    <img alt="Listed on mcpservers.sh" src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" width="232" height="44">
+  </picture>
+</a>
+```
+
+**HTML**:
+
+```html
+<a href="https://mcpservers.sh">
+  <img src="https://raw.githubusercontent.com/mcpservers-sh/awesome-mcp-servers/main/badges/listed-light.svg" alt="Listed on mcpservers.sh" width="232" height="44">
+</a>
+```
+
+Replace the link with your own mcpservers.sh listing URL once your server is listed. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full submission steps.
+
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then open a pull request or use the [submission form](https://github.com/mcpservers-sh/awesome-mcp-servers/issues/new?template=submit.yml).
+
+## License
+
+[MIT](LICENSE)
