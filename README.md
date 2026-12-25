@@ -113,7 +113,7 @@ This list currently includes **30 MCP servers** across **8 categories**, mirrori
 
 ## Get Listed & Get the Verified Badge
 
-The **Listed on mcpservers.sh** badge is optional. Adding it to your README, docs, or website lets us confirm you maintain the server, and listings with the badge are prioritised for **Verified status** and **fast-track review**.
+The standard free submission path stays open and does not require a badge. **Fast-track review and Verified status** require placing the monochrome **Listed on mcpservers.sh** badge on the project's official website or documentation page, such as the homepage footer or docs page. A GitHub README alone does not qualify for fast-track review or Verified status.
 
 <p align="center">
   <a href="https://mcpservers.sh"><img src="badges/listed-light.svg" alt="MCPServers" width="154" height="38"></a>
